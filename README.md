@@ -15,7 +15,7 @@ data workflows, and improving data quality.
 ## Technical Skills
 
 - Languages: Python, SQL, T-SQL
-- Databases: SQL Server, MariaDB, MySQL
+- Databases: SQL Server, PostgreSQL, MySQL
 - Data Warehouse: Google BigQuery
 - Data Engineering: ETL, CDC, Incremental Loading,
   Data Validation, Reconciliation, Backfill
